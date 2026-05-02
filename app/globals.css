@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Spathafold';
+  src: url('/fonts/SpathaFold.woff2') format('woff2'),
+       url('/fonts/SpathaFold.woff')  format('woff'),
+       url('/fonts/SpathaFold.otf')   format('opentype'),
+       url('/fonts/SpathaFold.ttf')   format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: #F5F5F5;
+  color: #1A3528;
+  font-family: 'Spathafold', -apple-system, sans-serif;
+}
+
+em, i, cite, var, address, dfn, .italic {
+  font-style: normal !important;
+}
+
+::selection {
+  background: #C4522A;
+  color: #EDE5D0;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  height: 4px;
+  background: rgba(26, 53, 40, 0.1);
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #C4522A;
+  border-radius: 999px;
+  cursor: pointer;
+  border: 2px solid #F5F5F5;
+}
